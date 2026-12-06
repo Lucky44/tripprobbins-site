@@ -8,14 +8,62 @@ const journalismContent = document.createElement('main');
 journalismContent.className = 'container';
 journalismContent.innerHTML = `
     <section id="journalism" class="glass-panel corner-brackets animate-in" style="animation-delay: 0.2s;">
-      <div class="header-coords">ID: 0xDE7A TS: 2026.02</div>
+      <div class="header-coords">ID: 0xDE7A TS: 2026.12</div>
       <div class="bottom-corners"></div>
       <div class="mono-accent">PROFILE_ENTRY: CAREER_TRACK</div>
       <h2>Journalism & Media</h2>
       
       <div class="content-body" style="margin-top: 2rem;">
-        <p>My first career path was in journalism, then I fell in love with teaching high school students. Now I have the best of both worlds, teaching journalism to teens. I also do some writing on the side now and then.</p>
+        <p>My first career path was in journalism, then I fell in love with teaching high school students. Now I have the best of both worlds, teaching journalism to teens. I also do some writing on the side.</p>
         
+
+        <!-- Coastside Magazine 2026 -->
+        <div class="featured-article glass-panel corner-brackets" style="margin-top: 3rem; padding: 2rem;">
+          <div class="bottom-corners"></div>
+          <div class="mono-accent">- Current_2026.12: Coastside_Magazine -</div>
+          <h3 style="margin: 1rem 0;">Falling Off a Cliff and Landing on a Big, Fluffy Pillow</h3>
+          <p>Photos and story for the December 2026 issue of Coastside Magazine. When adults with intellectual and developmental disabilities turn 22, they fall off the "services cliff." The Big Wave Center in Half Moon Bay opened in July after 27 years in the making, and it is changing lives.</p>
+          <p style="margin-top: 1rem;"><a href="/assets/coastside-2026-12-big-wave.pdf" target="_blank" class="glass-link uniform-width" style="text-decoration: none;">OPEN_ARTICLE_PDF</a></p>
+
+          <div class="magazine-spreads" style="display: flex; flex-direction: column; gap: 3rem; margin-top: 2rem;">
+            <div class="spread-item glass-panel" style="padding: 1rem;">
+                <div class="mono-accent" style="margin-bottom: 0.5rem; font-size: 0.7rem;">- BIG_WAVE_18-19 -</div>
+                <img src="/assets/bigwave-spread-1.jpg" alt="Falling Off a Cliff and Landing on a Big, Fluffy Pillow, pages 18-19" style="width: 100%; height: auto; border: 1px solid var(--border-color);">
+            </div>
+            <div class="spread-item glass-panel" style="padding: 1rem;">
+                <div class="mono-accent" style="margin-bottom: 0.5rem; font-size: 0.7rem;">- BIG_WAVE_20-21 -</div>
+                <img src="/assets/bigwave-spread-2.jpg" alt="Falling Off a Cliff and Landing on a Big, Fluffy Pillow, pages 20-21" style="width: 100%; height: auto; border: 1px solid var(--border-color);">
+            </div>
+            <div class="spread-item glass-panel" style="padding: 1rem;">
+                <div class="mono-accent" style="margin-bottom: 0.5rem; font-size: 0.7rem;">- BIG_WAVE_22-23 -</div>
+                <img src="/assets/bigwave-spread-3.jpg" alt="Falling Off a Cliff and Landing on a Big, Fluffy Pillow, pages 22-23" style="width: 100%; height: auto; border: 1px solid var(--border-color);">
+            </div>
+          </div>
+        </div>
+
+        <div class="featured-article glass-panel corner-brackets" style="margin-top: 3rem; padding: 2rem;">
+          <div class="bottom-corners"></div>
+          <div class="mono-accent">- Current_2026.11: Coastside_Magazine -</div>
+          <h3 style="margin: 1rem 0;">Pumpkins, Beaches, Big-Wave Surfing and...Wasabi?</h3>
+          <p>Story and photos for the November 2026 "Eat + Drink" issue of Coastside Magazine. Two Bay Area electricians spent 15 years learning to grow <em>Wasabia japonica</em> on the Half Moon Bay coast. Their rhizomes now ship to high-end restaurants from the Bay Area to New York.</p>
+          <p style="margin-top: 1rem;"><a href="/assets/coastside-2026-11-wasabi.pdf" target="_blank" class="glass-link uniform-width" style="text-decoration: none;">OPEN_ARTICLE_PDF</a></p>
+
+          <div class="magazine-spreads" style="display: flex; flex-direction: column; gap: 3rem; margin-top: 2rem;">
+            <div class="spread-item glass-panel" style="padding: 1rem;">
+                <div class="mono-accent" style="margin-bottom: 0.5rem; font-size: 0.7rem;">- WASABI_14-15 -</div>
+                <img src="/assets/wasabi-spread-1.jpg" alt="Pumpkins, Beaches, Big-Wave Surfing and Wasabi, pages 14-15" style="width: 100%; height: auto; border: 1px solid var(--border-color);">
+            </div>
+            <div class="spread-item glass-panel" style="padding: 1rem;">
+                <div class="mono-accent" style="margin-bottom: 0.5rem; font-size: 0.7rem;">- WASABI_16-17 -</div>
+                <img src="/assets/wasabi-spread-2.jpg" alt="Pumpkins, Beaches, Big-Wave Surfing and Wasabi, pages 16-17" style="width: 100%; height: auto; border: 1px solid var(--border-color);">
+            </div>
+            <div class="spread-item glass-panel" style="padding: 1rem;">
+                <div class="mono-accent" style="margin-bottom: 0.5rem; font-size: 0.7rem;">- WASABI_18-19 -</div>
+                <img src="/assets/wasabi-spread-3.jpg" alt="Pumpkins, Beaches, Big-Wave Surfing and Wasabi, pages 18-19" style="width: 100%; height: auto; border: 1px solid var(--border-color);">
+            </div>
+          </div>
+        </div>
+
         <!-- Half Moon Bay Magazine -->
         <div class="featured-article glass-panel corner-brackets" style="margin-top: 3rem; padding: 2rem;">
           <div class="bottom-corners"></div>
